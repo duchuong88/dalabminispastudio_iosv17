@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "786020875500",
+    "firebase_url": "https://dalab-spa-studio-default-rtdb.firebaseio.com",
+    "project_id": "dalab-spa-studio",
+    "storage_bucket": "dalab-spa-studio.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786020875500:android:5bb86fc77254bf860f39c9",
+        "android_client_info": {
+          "package_name": "dalabminispastudio.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbk61sXijFRqw7dZsKWHbJFQKwUZJWV9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
